@@ -105,6 +105,8 @@ deadpool-ai/
     └── build_dashboard_stats.py <- rebuilds the dashboard numbers from the Kaggle CSV
 ```
 
+[![Architecture diagram of mostafaai10/deadpool-ai](https://gitdiagram.com/mostafaai10/deadpool-ai/diagram.png)](https://gitdiagram.com/mostafaai10/deadpool-ai?utm_source=readme&utm_medium=picture)
+
 ## 4. API
 
 Interactive documentation: http://localhost:8000/api/docs
