@@ -1,8 +1,7 @@
 # Deadpool AI
 
 Early warning for severe startup distress. Enter a startup's numbers and get the chance of severe distress
-and of closing, the main drivers, a 12-month forecast with what-if scenarios, an AI-written plan, and a
-market dashboard built from 24,999 startups.
+and of closing, the main drivers, a 12-month forecast with what-if scenarios, an AI-written plan.
 
 - **Website and platform:** landing page, platform with sidebar (Assessment, Scenarios, AI advisor, Dashboard, Method)
 - **Back end:** FastAPI. Validates input, runs the calibrated machine learning model, builds scenarios, calls the AI advisor
