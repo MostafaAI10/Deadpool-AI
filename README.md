@@ -168,3 +168,7 @@ product, team or customers. Recommendations are general guidance, not financial 
 ## Third-party components
 
 Chart.js (MIT), Syne and Inter fonts (SIL Open Font License). Licence files are in `frontend/vendor/` and `frontend/fonts/`.
+
+## Author
+ **MOSTAFA ABDELHAMED** | Junior AI & DS Researcher | NVIDIA Gen AI Certified
+ [LinkedIn](https://www.linkedin.com/in/mostafa-abdelhamed-88a447286)
