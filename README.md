@@ -1,5 +1,7 @@
 # Deadpool AI
 
+![image alt](https://github.com/MostafaAI10/OmniData-MCP/blob/750464122b76be8105a0e212e124aa1fd6ff4a50/MCP-Banner.png)
+
 Early warning for severe startup distress. Enter a startup's numbers and get the chance of severe distress
 and of closing, the main drivers, a 12-month forecast with what-if scenarios, an AI-written plan.
 
