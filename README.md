@@ -2,8 +2,7 @@
 
 ![image alt](https://github.com/MostafaAI10/Deadpool-AI/blob/571ce0c8a0df2f50e0312eb06e0c17772f66ca7d/Banner.png)
 
-Early warning for severe startup distress. Enter a startup's numbers and get the chance of severe distress
-and of closing, the main drivers, a 12-month forecast with what-if scenarios, an AI-written plan.
+DEADPOOL.AI is an intelligent startup analysis and decision-support platform designed to help founders understand their business performance, evaluate financial risks, explore strategic scenarios, and make smarter decisions.
 
 - **Website and platform:** landing page, platform with sidebar (Assessment, Scenarios, AI advisor, Dashboard, Method)
 - **Back end:** FastAPI. Validates input, runs the calibrated machine learning model, builds scenarios, calls the AI advisor
