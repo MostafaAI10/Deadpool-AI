@@ -74,7 +74,18 @@ Do not share the `.env` file and do not commit it (it is already in `.gitignore`
 
 ---
 
-## 3. Project structure
+## 3. Data & Models Insights
+
+![image alt](https://github.com/MostafaAI10/Deadpool-AI/blob/7b45be4eb3e887858d3f0c766bf31e9e385c5681/Dataset%20%26%20Models%20insights/Screenshot%20(358).png)
+![image alt](https://github.com/MostafaAI10/Deadpool-AI/blob/7b45be4eb3e887858d3f0c766bf31e9e385c5681/Dataset%20%26%20Models%20insights/Screenshot%20(359).png)
+![image alt](https://github.com/MostafaAI10/Deadpool-AI/blob/7b45be4eb3e887858d3f0c766bf31e9e385c5681/Dataset%20%26%20Models%20insights/Screenshot%20(360).png)
+![image alt](https://github.com/MostafaAI10/Deadpool-AI/blob/7b45be4eb3e887858d3f0c766bf31e9e385c5681/Dataset%20%26%20Models%20insights/Screenshot%20(361).png)
+![image alt](https://github.com/MostafaAI10/Deadpool-AI/blob/7b45be4eb3e887858d3f0c766bf31e9e385c5681/Dataset%20%26%20Models%20insights/Screenshot%20(362).png)
+![image alt](https://github.com/MostafaAI10/Deadpool-AI/blob/7b45be4eb3e887858d3f0c766bf31e9e385c5681/Dataset%20%26%20Models%20insights/Screenshot%20(363).png)
+
+---
+
+## 4. Project structure
 
 ```
 deadpool-ai/
@@ -108,7 +119,7 @@ deadpool-ai/
 
 ![image alt](https://github.com/MostafaAI10/Deadpool-AI/blob/e78bd6575b7216f379d9e88c9ee115b797124665/deadpool-ai-diagram.png)
 
-## 4. API
+## 5. API
 
 Interactive documentation: http://localhost:8000/api/docs
 
@@ -121,7 +132,7 @@ Interactive documentation: http://localhost:8000/api/docs
 | `GET /api/health` | Status, model version, advisor state |
 | `GET /api/options` | Allowed values for the form |
 
-## 5. How it works
+## 6. How it works
 
 - **Target:** severe distress = more than 50% of peak headcount laid off. In the data every such startup ended closed (61%) or in a fire sale (39%).
 - **Features:** funding, ARR, burn, runway, seven ratios, company age, stage, investor tier, domain, AI adoption. Layoff data is never used for the score.
@@ -132,7 +143,7 @@ Interactive documentation: http://localhost:8000/api/docs
 
 Test results (held-out test set, 6,250 startups): ROC-AUC 0.875, PR-AUC 0.644, Brier score 0.065 (0.107 for always guessing the average).
 
-## 6. Development without Docker (optional)
+## 7. Development without Docker (optional)
 
 Use Python 3.11, then from `backend/`:
 
@@ -147,7 +158,7 @@ uvicorn main:app --reload
 On Windows machines with Smart App Control or Application Control policies, Python libraries such as pandas
 can be blocked. That is the reason this project is meant to run in Docker.
 
-## 7. Troubleshooting
+## 8. Troubleshooting
 
 | Problem | What to do |
 |---|---|
@@ -159,7 +170,7 @@ can be blocked. That is the reason this project is meant to run in Docker.
 | Advisor says the model is not available | Set `GROQ_MODEL` in `.env` to a model from the Groq models page |
 | Changed `.env` but nothing changed | Containers read `.env` only at start: `docker compose up -d --force-recreate` |
 
-## 8. Limits
+## 9. Limits
 
 The estimates describe patterns in one dataset of 25,000 startups. Some patterns are unusually clean, which
 suggests rules built into the data, so real-world results can differ. The model knows nothing about a startup's
